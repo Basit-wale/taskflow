@@ -1,2 +1,6 @@
-# taskflow
-A simple task management application for organizing daily tasks
+## Planned Features
+
+- Create and manage tasks
+- Mark tasks as completed
+- Assign due dates to tasks
+- Track task completion status.
