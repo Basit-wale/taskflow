@@ -1,6 +1,2 @@
-## Planned Features
-
-- Create and manage tasks
-- Assign due dates to tasks
-- Track task completion status
-- Organise daily activities
+## Task Completion
+Users should be able to mark tasks as completed and reverse the action when neccessary.
